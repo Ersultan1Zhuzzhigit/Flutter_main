@@ -29,7 +29,7 @@
 - Three sentences I told them — what I would ask first:
 
 ## Level 2 — CV
-Draft: [docs/cv.md](docs/cv.md) → export to one page as `docs/cv.pdf` (or keep private and link here).
+CV: [docs/cv.pdf](docs/cv.pdf) (one page), source [docs/cv.md](docs/cv.md). Skills follow the course outcomes in the syllabus; every "Keep" item points to a file in practice_09/10/12 or study_meet.
 
 "What would you ask me first?" [FILL]
 - Someone who hires developers:

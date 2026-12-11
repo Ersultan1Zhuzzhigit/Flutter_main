@@ -1,10 +1,10 @@
-# Ersultan Zhuzzhigit
+# Er-Sultan Zhuzzhigit
 **Junior Flutter Developer** · Almaty, Kazakhstan
 
-[email] · github.com/Ersultan1Zhuzzhigit · linkedin.com/in/[handle]
+zhuzzhigit@gmail.com · github.com/Ersultan1Zhuzzhigit · LinkedIn: Er-Sultan Zhuzzhigit
 
 ## Education
-**Kazakh-British Technical University (KBTU)**, School of IT and Engineering — B.Sc. [programme], expected [year]
+**Kazakh-British Technical University (KBTU)**, School of IT and Engineering — B.Sc. in Computer Engineering and Software
 
 Mobile Application Development with Flutter I (Fall 2026): two defended lab projects, a signed release build, live code defences without internet or AI tools.
 
@@ -29,4 +29,4 @@ github.com/Ersultan1Zhuzzhigit/Flutter_main/tree/main/Flutter_2026-main/study_me
 **Learning:** Flutter DevTools profiling, iOS release, CI, Riverpod / Bloc
 
 ## Languages
-Kazakh — native · Russian — fluent · English — [level]
+Kazakh — native · Russian — fluent · English — B1 (Intermediate)

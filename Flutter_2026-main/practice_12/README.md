@@ -1,6 +1,38 @@
-# Users
+# Users — a Flutter REST client
 
-A Flutter users directory with offline cache, secure sign-in and a profile photo.
+A users directory for a REST API that keeps working offline: cached list, secure sign-in and a profile photo.
+
+| ![list](docs/list.png) | ![offline](docs/offline.png) |
+|---|---|
+
+## Run it
+```
+flutter pub get
+flutter run --dart-define=USE_FAKES=true        # no network needed
+flutter run --dart-define-from-file=env/prod.json
+```
+Release APK (arm64): see **Releases** → v1.0.1 — install on any Android phone.
+
+## Architecture (five lines)
+- `features/<name>/` — screen, ChangeNotifier, repository, per feature (users, auth, settings, profile, about)
+- `core/api/` — ApiClient: Uri.https, 10 s timeout, sealed ApiException
+- repositories behind interfaces; fakes for tests and demo mode (`USE_FAKES`)
+- storage: shared_preferences (settings), secure storage (token), file cache (`users.json`)
+- `flutter test`: 10 tests — models, error mapping, one widget test
+
+## Team
+| Area | Owner | Reviewer |
+|---|---|---|
+| users list, cache, API client | Ersultan | [classmate] |
+| auth, settings, profile | Ersultan | [classmate] |
+
+## Decisions
+The git history is short, so the plan is written here:
+1. Fake repository and the four list states (loading / error / empty / data) — the screens never depend on the network.
+2. `ApiClient` with one sealed exception type, then `HttpUserRepository` on top of it, tested with `MockClient`.
+3. Settings in shared_preferences read in `main()` before `runApp` — no flash of the wrong theme.
+4. Token in secure storage, never in prefs; offline cache in Documents, not Temporary.
+5. Signed, obfuscated arm64 release with build-time `env/*.json` — no host or key in the code.
 
 ## Set up (once)
 ```bash

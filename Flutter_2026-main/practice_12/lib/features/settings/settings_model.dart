@@ -16,6 +16,9 @@ class SettingsModel extends ChangeNotifier {
         _avatarPath = avatarPath,
         _devHost = devHost;
 
+  /// One spelling of the key, shared by main() (read) and setDevHost (write).
+  static const devHostKey = 'devApiHost';
+
   final SharedPreferencesAsync _prefs;
 
   bool _dark;
@@ -59,9 +62,9 @@ class SettingsModel extends ChangeNotifier {
     _devHost = host;
     notifyListeners();
     if (host == null) {
-      await _prefs.remove('devApiHost');
+      await _prefs.remove(devHostKey);
     } else {
-      await _prefs.setString('devApiHost', host);
+      await _prefs.setString(devHostKey, host);
     }
   }
 }

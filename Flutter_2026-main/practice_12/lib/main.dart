@@ -31,7 +31,7 @@ Future<void> main() async {
   final token = await store.readToken(); // String?
 
   // The developer override exists in debug builds only.
-  final devHost = kDebugMode ? await prefs.getString('devApiHostЯ') : null;
+  final devHost = kDebugMode ? await prefs.getString(SettingsModel.devHostKey) : null;
   final host = devHost ?? Env.host;
 
   final UserRepository repo = Env.useFakes

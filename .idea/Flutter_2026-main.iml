@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="JAVA_MODULE" version="4">
+  <component name="NewModuleRootManager" inherit-compiler-output="true">
+    <exclude-output />
+    <content url="file://$MODULE_DIR$">
+      <excludeFolder url="file://$MODULE_DIR$/Flutter_2026-main/practice_09/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/Flutter_2026-main/practice_09/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/Flutter_2026-main/practice_09/build" />
+      <excludeFolder url="file://$MODULE_DIR$/Flutter_2026-main/practice_10/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/Flutter_2026-main/practice_10/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/Flutter_2026-main/practice_10/build" />
+      <excludeFolder url="file://$MODULE_DIR$/Flutter_2026-main/practice_12/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/Flutter_2026-main/practice_12/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/Flutter_2026-main/practice_12/build" />
+      <excludeFolder url="file://$MODULE_DIR$/Flutter_2026-main/practice_5/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/Flutter_2026-main/practice_5/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/Flutter_2026-main/practice_5/build" />
+      <excludeFolder url="file://$MODULE_DIR$/Flutter_2026-main/reactive_screen/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/Flutter_2026-main/reactive_screen/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/Flutter_2026-main/reactive_screen/build" />
+      <excludeFolder url="file://$MODULE_DIR$/Flutter_2026-main/screens_that_lead_of_screens/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/Flutter_2026-main/screens_that_lead_of_screens/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/Flutter_2026-main/screens_that_lead_of_screens/build" />
+      <excludeFolder url="file://$MODULE_DIR$/Flutter_2026-main/study_meet/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/Flutter_2026-main/study_meet/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/Flutter_2026-main/study_meet/build" />
+      <excludeFolder url="file://$MODULE_DIR$/Flutter_2026-main/users_api/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/Flutter_2026-main/users_api/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/Flutter_2026-main/users_api/build" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+    <orderEntry type="library" name="Dart SDK" level="project" />
+    <orderEntry type="library" name="Dart Packages" level="project" />
+  </component>
+</module>
